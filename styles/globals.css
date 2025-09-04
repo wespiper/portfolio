@@ -1,0 +1,251 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import JetBrains Mono from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap");
+
+/* Source Sans 3 (self-hosted variable fonts) */
+@font-face {
+    font-family: "SourceSans3";
+    src: url("/assets/fonts/Source_Sans_3/SourceSans3-VariableFont_wght.ttf")
+        format("truetype");
+    font-weight: 200 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "SourceSans3";
+    src: url("/assets/fonts/Source_Sans_3/SourceSans3-Italic-VariableFont_wght.ttf")
+        format("truetype");
+    font-weight: 200 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+html {
+    min-height: 100%;
+    overflow-x: hidden;
+    font-family: "SourceSans3", "Source Sans 3", "Source Sans Pro",
+        ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    min-height: 100%;
+    @apply bg-slate-700 text-white/90 antialiased;
+    font-family: "SourceSans3", "Source Sans 3", "Source Sans Pro",
+        ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+#__next {
+    min-height: 100%;
+}
+
+/* Enhanced link styles */
+a {
+    @apply transition-colors duration-200;
+}
+
+/* Container utility */
+.container {
+    @apply mx-auto max-w-6xl px-6;
+}
+
+/* Typography utilities for better hierarchy */
+.text-display {
+    @apply text-5xl font-bold tracking-tight md:text-7xl lg:text-8xl;
+}
+
+.text-heading-1 {
+    @apply text-3xl font-bold md:text-4xl;
+}
+
+.text-heading-2 {
+    @apply text-2xl font-semibold md:text-3xl;
+}
+
+.text-body-large {
+    @apply text-lg leading-relaxed md:text-xl;
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+    @apply outline-2 outline-offset-2 outline-secondary;
+}
+
+/* Smooth scrolling enhancement */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom selection color */
+::selection {
+    @apply bg-secondary/20 text-white-90;
+}
+
+/* Gradient border utility for subtle inventiveness */
+.gradient-border {
+    position: relative;
+    border: 1px solid transparent;
+    background: linear-gradient(
+                rgba(248, 248, 248, 0.9),
+                rgba(248, 248, 248, 0.9)
+            )
+            padding-box,
+        conic-gradient(
+                from 180deg at 50% 50%,
+                theme("colors.secondary") 0deg,
+                theme("colors.accent") 140deg,
+                theme("colors.primary") 320deg
+            )
+            border-box;
+}
+
+/* Glassmorphism utility with graceful fallback */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 24px rgba(10, 25, 47, 0.06);
+}
+@supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
+    .glass-panel {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.45);
+        border: 1px solid rgba(255, 255, 255, 0.55);
+    }
+}
+
+.panel {
+    @apply bg-white-90 backdrop-filter p-6 rounded-lg shadow-md;
+}
+
+/* --- Paper Grid Background ------------------------------- */
+:root {
+    --paper-bg: #fcfcf9; /* warm off-white paper base */
+    --grid-size: 32px; /* notebook square size */
+    --grid-line: rgba(80, 120, 220, 0.16); /* faint blue lines */
+    --texture-opacity: 0.12; /* subtlety of crumple overlay */
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --paper-bg: #0d0f12;
+        --grid-line: rgba(120, 170, 255, 0.12);
+        --texture-opacity: 0.1;
+    }
+}
+
+.paper-grid-bg {
+    background-color: var(--paper-bg);
+    background-image: url("../assets/boliviainteligente-aqNOHzpCWo0-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll; /* remove fixed for now */
+    position: relative;
+    isolation: isolate;
+}
+
+.paper-grid-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0; /* paint above background, below content */
+    pointer-events: none;
+    opacity: 0; /* very subtle overlay */
+    background: var(--paper-bg); /* warm paper tone overlay */
+    mix-blend-mode: multiply; /* subtle color tinting */
+}
+
+/* Optional: Add a subtle gradient overlay for better text readability */
+.paper-grid-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0; /* much more subtle */
+    background: radial-gradient(
+        ellipse at center,
+        transparent 30%,
+        rgba(252, 252, 249, 0.8) 100%
+    );
+}
+
+/* Ensure <body> can host ::after when used directly */
+body.paper-grid-bg {
+    min-height: 100%;
+}
+
+/* Subtle brand grid background (ordered, not sterile) */
+.bg-brand-grid {
+    background-color: #ffffff;
+    background-image: linear-gradient(
+            to right,
+            rgba(10, 25, 47, 0.06) 1px,
+            transparent 1px
+        ),
+        linear-gradient(to bottom, rgba(10, 25, 47, 0.06) 1px, transparent 1px),
+        linear-gradient(to right, rgba(10, 25, 47, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(10, 25, 47, 0.035) 1px, transparent 1px);
+    background-size: 32px 32px, 32px 32px, 160px 160px, 160px 160px;
+}
+
+/* --- Inventive landing page enhancements --- */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.mesh-bg {
+    background-image: radial-gradient(
+            800px 400px at 10% 10%,
+            rgba(59, 130, 246, 0.2),
+            transparent 60%
+        ),
+        radial-gradient(
+            600px 300px at 90% 20%,
+            rgba(251, 191, 36, 0.18),
+            transparent 60%
+        ),
+        radial-gradient(
+            700px 350px at 50% 90%,
+            rgba(10, 25, 47, 0.2),
+            transparent 60%
+        );
+    filter: saturate(1.08);
+}
+
+.grid-overlay {
+    background-image: linear-gradient(
+            to right,
+            rgba(10, 25, 47, 0.06) 1px,
+            transparent 1px
+        ),
+        linear-gradient(to bottom, rgba(10, 25, 47, 0.06) 1px, transparent 1px);
+    background-size: 20px 20px;
+    mask-image: radial-gradient(ellipse at center, black 65%, transparent 100%);
+}
+
+.marquee-track {
+    animation: marquee 18s linear infinite;
+}

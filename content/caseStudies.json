@@ -1,0 +1,65 @@
+[
+  {
+    "title": "ElectionGuard (Microsoft Partnership)",
+    "sections": {
+      "situation": "**Designing Democracy: Building a Secure, Accessible Voting Interface**\nElections are among the most high-stakes environments for UI design. Microsoft’s ElectionGuard project required interfaces that were both bulletproof secure and universally accessible, meeting federal standards and ensuring every citizen could participate.",
+      "task": "As Lead Frontend Engineer, I was responsible for architecting the voting interface: it had to be intuitive for voters of all abilities, while resilient against errors and misuse.",
+      "action": "Designed fail-safe UI patterns that prevented common ballot mistakes.\nImplemented accessibility-first design, ensuring compliance with Section 508 and WCAG standards.\nBuilt the frontend in React + TypeScript, collaborating with state officials, auditors, and Microsoft engineers.\nApplied invisible design philosophy: if voters noticed the interface, it meant we had failed.",
+      "result": "was a secure, accessible system that passed audits and was adopted in pilot programs across the U.S. It reinforced my belief that good design is invisible but indispensable."
+    }
+  },
+  {
+    "title": "PBS Distribution — Product Information Management (PIM)",
+    "sections": {
+      "situation": "**From Chaos to Clarity: Architecting a Unified Enterprise System**",
+      "task": "",
+      "action": "",
+      "result": ""
+    }
+  },
+  {
+    "title": "PBS Distribution managed hundreds of thousands of products across fragmented tools, slowing workflows and introducing errors. A unified PIM system was critical.",
+    "sections": {
+      "situation": "",
+      "task": "As the sole UI engineer, I was tasked with building the system from scratch — creating a scalable frontend architecture that could support 100+ staff across departments.",
+      "action": "Architected a modular component library & design system.\nConsolidated six disparate data sources into a single source of truth.\nBuilt complex cross-entity search & relationship filtering.\nLed code reviews, mentored peers, and created developer-friendly extensibility.\nThe platform is now used daily by 100+ staff, improving efficiency and accuracy across departments, and showcasing my leadership through designing infrastructure that empowers others.",
+      "result": ""
+    }
+  },
+  {
+    "title": "Foreign Policy — Digital Engagement Platform",
+    "sections": {
+      "situation": "**Designing for Growth: Subscriptions, Retention, and Performance**",
+      "task": "",
+      "action": "",
+      "result": ""
+    }
+  },
+  {
+    "title": "Foreign Policy needed to modernize its digital presence to increase subscriptions and engagement with its global readership.",
+    "sections": {
+      "situation": "",
+      "task": "As part of a flat dev team, I took leadership on frontend initiatives to rebuild the subscription flow, optimize performance, and make content more engaging.",
+      "action": "Rebuilt subscription services in React + Angular.\nRedesigned onboarding using A/B testing + data-driven UX.\nDrove accessibility compliance (WCAG 2.1 AA/AAA).\nOptimized global performance with lazy loading + CDN distribution.\nMentored peers on frontend best practices and modern tooling.",
+      "result": "a 40% increase in subscriptions, 25% higher retention, and 35% faster performance — proof that invisible design can deliver visible business impact."
+    }
+  },
+  {
+    "title": "Signal Box — AI Orchestration Engine",
+    "sections": {
+      "situation": "**Coordinating AI Agents with Reliability and Consensus**",
+      "task": "As AI agents proliferate, orchestrating them into reliable, collaborative systems is a major challenge. Single-agent pipelines fail in correctness, resilience, and explainability.\nI founded Signal Box to explore multi-agent orchestration with a focus on quality-first, reality-first operation — not simulations, but real-world calls and consensus.",
+      "action": "Designed a core orchestration engine with:\n5-factor confidence evaluation\nByzantine fault-tolerant team protocols\nBayesian consensus with proofs\nReliability patterns (circuit breakers, adaptive timeouts)\nBuilt a modular pipeline for flexible adoption.\nFocused on correctness + auditability over raw speed.",
+      "result": "a functioning research prototype published on GitHub/PyPI, demonstrating new paradigms for trustworthy AI orchestration and positioning as a testbed for future low-latency local models."
+    }
+  },
+  {
+    "title": "Scribe Tree Writer — AI as Thinking Partner",
+    "sections": {
+      "situation": "**Transforming AI from Answer Machine to Socratic Partner**\nAI tools like ChatGPT risk creating an illusion of knowledge — polished outputs that weaken critical thinking. Educators and students face a hidden crisis: over-reliance leading to dependency.\nI designed Scribe Tree Writer to test a new philosophy: Bounded Enhancement for Learning. The system constrains AI into being a Socratic partner, guiding thought instead of replacing it.",
+      "task": "",
+      "action": "Architected a full-stack prototype (React, TypeScript, Python, PostgreSQL).\nDesigned AI responses to ask questions, not give answers.\nIntroduced reflection gates: students must articulate thinking before receiving guidance.\nBuilt adaptive levels of support — deeper reflection unlocked more nuanced questioning.\nMade learning visible by logging intellectual growth, not just outputs.",
+      "result": "a working model for AI that strengthens, not weakens, human cognition. It attracted educator interest for pilot studies and was published as an open framework for collaboration."
+    }
+  }
+]

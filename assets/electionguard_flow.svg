@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="340" viewBox="0 0 1400 340">
+  <defs>
+    <style>
+      .title { font: 600 20px Inter, Arial, sans-serif; fill: #0A192F; }
+      .label { font: 500 16px Inter, Arial, sans-serif; fill: #0A192F; }
+      .small { font: 400 12px Inter, Arial, sans-serif; fill: #64748B; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="340" fill="#FFFFFF"/>
+  <text x="24" y="36" class="title">ElectionGuard — End-to-End Verifiable Voting (Illustrative Flow)</text>
+  <text x="24" y="60" class="small">Encryption → verifiable receipt → publish encrypted ballots → public verification → tally</text>
+
+  <!-- Step boxes -->
+  <g transform="translate(30,100)">
+    <rect width="200" height="100" rx="16" fill="#F3F4F6" stroke="#0A192F" stroke-width="2"/>
+    <text x="100" y="44" class="label" text-anchor="middle">Voter UI</text>
+    <text x="100" y="70" class="small" text-anchor="middle">Ballot selection</text>
+  </g>
+
+  <g transform="translate(270,100)">
+    <rect width="220" height="100" rx="16" fill="#F3F4F6" stroke="#0A192F" stroke-width="2"/>
+    <text x="110" y="44" class="label" text-anchor="middle">Encrypt Ballot</text>
+    <text x="110" y="70" class="small" text-anchor="middle">Homomorphic encryption</text>
+  </g>
+
+  <g transform="translate(530,100)">
+    <rect width="220" height="100" rx="16" fill="#F3F4F6" stroke="#0A192F" stroke-width="2"/>
+    <text x="110" y="44" class="label" text-anchor="middle">Receipt (Code)</text>
+    <text x="110" y="70" class="small" text-anchor="middle">Voter can later check inclusion</text>
+  </g>
+
+  <g transform="translate(790,100)">
+    <rect width="240" height="100" rx="16" fill="#F3F4F6" stroke="#0A192F" stroke-width="2"/>
+    <text x="120" y="44" class="label" text-anchor="middle">Publish Encrypted Ballots</text>
+    <text x="120" y="70" class="small" text-anchor="middle">Public bulletin board</text>
+  </g>
+
+  <g transform="translate(1070,100)">
+    <rect width="280" height="100" rx="16" fill="#F3F4F6" stroke="#0A192F" stroke-width="2"/>
+    <text x="140" y="44" class="label" text-anchor="middle">Public Verification & Tally</text>
+    <text x="140" y="70" class="small" text-anchor="middle">Independent verifiers; publish results</text>
+  </g>
+
+  <!-- arrows -->
+  <line x1="230" y1="150" x2="270" y2="150" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="490" y1="150" x2="530" y2="150" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="750" y1="150" x2="790" y2="150" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="1030" y1="150" x2="1070" y2="150" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- footer note -->
+  <text x="24" y="320" class="small">Illustrative diagram. Aligns with ElectionGuard concepts: encryption, receipts, public posting, independent verification & tally.</text>
+</svg>

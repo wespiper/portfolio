@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <style>
+      .title { font: 600 24px Inter, Arial, sans-serif; fill: #0A192F; }
+      .label { font: 600 16px Inter, Arial, sans-serif; fill: #0A192F; }
+      .meta { font: 400 12px Inter, Arial, sans-serif; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1200" height="700" fill="#FFFFFF"/>
+  <text x="24" y="40" class="title">Scribe Tree Writer — Question‑Only (Socratic) Interaction</text>
+  <text x="24" y="66" class="meta">Prototype concept: AI never gives answers — it asks structured questions to strengthen understanding.</text>
+
+  <!-- Left panel: conversation -->
+  <rect x="60" y="110" width="760" height="520" rx="20" fill="#F3F4F6" stroke="#0A192F" stroke-width="2"/>
+  <!-- User bubble -->
+  <rect x="100" y="150" width="360" height="70" rx="12" fill="#FFFFFF" stroke="#0A192F" stroke-width="1.5"/>
+  <text x="120" y="190" class="meta">Student: I'm trying to understand diffusion models.</text>
+  <!-- AI question bubble -->
+  <rect x="380" y="240" width="380" height="90" rx="12" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="400" y="270" class="meta">AI (Socratic): What problem do diffusion models solve,</text>
+  <text x="400" y="290" class="meta">and how is "noise" used in training?</text>
+  <!-- User bubble 2 -->
+  <rect x="100" y="350" width="420" height="80" rx="12" fill="#FFFFFF" stroke="#0A192F" stroke-width="1.5"/>
+  <text x="120" y="385" class="meta">Student: They generate data by reversing noise,</text>
+  <text x="120" y="405" class="meta">but I'm fuzzy on the forward process.</text>
+  <!-- AI question bubble 2 -->
+  <rect x="320" y="460" width="440" height="100" rx="12" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="340" y="490" class="meta">AI (Socratic): Can you outline the forward/noise process in 3 steps,</text>
+  <text x="340" y="510" class="meta">then identify what is learned to reverse it?</text>
+
+  <!-- Right sidebar: notes/memory -->
+  <rect x="860" y="110" width="280" height="520" rx="20" fill="#FFFFFF" stroke="#0A192F" stroke-width="2"/>
+  <text x="880" y="150" class="label">Notes / Memory</text>
+  <text x="880" y="180" class="meta">• Key terms: noise, reverse process</text>
+  <text x="880" y="200" class="meta">• Open questions: loss function, schedule</text>
+  <text x="880" y="230" class="meta">• Next: derive training objective</text>
+</svg>
